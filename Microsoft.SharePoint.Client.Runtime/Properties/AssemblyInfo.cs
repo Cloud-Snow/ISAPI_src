@@ -1,0 +1,24 @@
+using System;
+using System.Diagnostics;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using System.Security;
+
+[assembly: InternalsVisibleTo("Microsoft.SharePoint.Client.Authentication, PublicKey=0024000004800000940000000602000000240000525341310004000001000100afd4a0e7724151d5dd52cb23a30ded7c0091cc01cfe94b2bcd85b3f4eee3c4d8f6417bff763763a996d6b2dfc1e7c29bcfb8299779df8785cde2c168ceee480e570725f2468e782a9c2401302cf6dc17e119118ed2011937bae9698357ad21e8b6dfb40475d16e87eb03c744a5d32899a0dbc596a6b2cfa1e509be5fbd09facf")]
+[assembly: InternalsVisibleTo("Microsoft.SharePoint.Client, PublicKey=0024000004800000940000000602000000240000525341310004000001000100afd4a0e7724151d5dd52cb23a30ded7c0091cc01cfe94b2bcd85b3f4eee3c4d8f6417bff763763a996d6b2dfc1e7c29bcfb8299779df8785cde2c168ceee480e570725f2468e782a9c2401302cf6dc17e119118ed2011937bae9698357ad21e8b6dfb40475d16e87eb03c744a5d32899a0dbc596a6b2cfa1e509be5fbd09facf")]
+[assembly: AssemblyTitle("Microsoft.SharePoint.Client.Runtime")]
+[assembly: AssemblyDescription("Microsoft.SharePoint.Client.Runtime")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft Corporation")]
+[assembly: AssemblyProduct("Microsoft SharePoint Foundation")]
+[assembly: AssemblyCopyright("© 2016 Microsoft Corporation.  All rights reserved.")]
+[assembly: AssemblyTrademark("Microsoft® is a registered trademark of Microsoft Corporation. Windows® is a registered trademark of Microsoft Corporation.")]
+[assembly: AssemblyFileVersion("16.0.4300.1000")]
+[assembly: ComVisible(true)]
+[assembly: CLSCompliant(false)]
+[assembly: SecurityRules(SecurityRuleSet.Level1)]
+[assembly: SecurityTransparent]
+[assembly: InternalsVisibleTo("Microsoft.SharePoint, PublicKey=0024000004800000940000000602000000240000525341310004000001000100afd4a0e7724151d5dd52cb23a30ded7c0091cc01cfe94b2bcd85b3f4eee3c4d8f6417bff763763a996d6b2dfc1e7c29bcfb8299779df8785cde2c168ceee480e570725f2468e782a9c2401302cf6dc17e119118ed2011937bae9698357ad21e8b6dfb40475d16e87eb03c744a5d32899a0dbc596a6b2cfa1e509be5fbd09facf")]
+[assembly: InternalsVisibleTo("spmetal, PublicKey=0024000004800000940000000602000000240000525341310004000001000100afd4a0e7724151d5dd52cb23a30ded7c0091cc01cfe94b2bcd85b3f4eee3c4d8f6417bff763763a996d6b2dfc1e7c29bcfb8299779df8785cde2c168ceee480e570725f2468e782a9c2401302cf6dc17e119118ed2011937bae9698357ad21e8b6dfb40475d16e87eb03c744a5d32899a0dbc596a6b2cfa1e509be5fbd09facf")]
+[assembly: AssemblyVersion("16.0.0.0")]

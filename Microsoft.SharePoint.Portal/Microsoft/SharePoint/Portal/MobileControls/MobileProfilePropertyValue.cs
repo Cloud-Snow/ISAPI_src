@@ -1,0 +1,42 @@
+using System;
+using System.Security.Permissions;
+using Microsoft.SharePoint.MobileControls;
+using Microsoft.SharePoint.Security;
+using Microsoft.SharePoint.Utilities;
+
+namespace Microsoft.SharePoint.Portal.MobileControls;
+
+[PermissionSet(SecurityAction.InheritanceDemand, Name = "FullTrust")]
+[PermissionSet(SecurityAction.LinkDemand, Name = "FullTrust")]
+[SharePointPermission(SecurityAction.Demand, ObjectModel = true)]
+[SharePointPermission(SecurityAction.InheritanceDemand, ObjectModel = true)]
+public class MobileProfilePropertyValue : SPMobileLabel
+{
+	private string m_strPropName;
+
+	public string PropertyName
+	{
+		get
+		{
+			return m_strPropName;
+		}
+		set
+		{
+			m_strPropName = value;
+		}
+	}
+
+	protected override void OnPreRender(EventArgs e)
+	{
+		base.OnPreRender(e);
+		string valueProperty = MobileProfileProperty.GetValueProperty(Page, m_strPropName);
+		if (string.IsNullOrEmpty(valueProperty))
+		{
+			Visible = false;
+		}
+		else
+		{
+			base.Text = SPMobileUtility.GetEllipsisString(valueProperty, 256);
+		}
+	}
+}

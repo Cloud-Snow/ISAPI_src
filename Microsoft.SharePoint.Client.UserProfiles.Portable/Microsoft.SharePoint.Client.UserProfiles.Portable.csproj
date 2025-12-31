@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{EC853F22-B6F9-4BA6-9E3B-81EEBC097872}</ProjectGuid>
+    <ProjectTypeGuids>{786C830F-07A1-408B-BD7F-6EE04809D6DB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Library</OutputType>
+    <LangVersion>14.0</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Microsoft.SharePoint.Client.UserProfiles.Portable</AssemblyName>
+    <TargetFrameworkIdentifier>.NETPortable</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Profile78</TargetFrameworkProfile>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint.Client.Runtime.Portable" />
+    <Reference Include="System.Runtime" />
+    <Reference Include="Microsoft.SharePoint.Client.Portable" />
+    <Reference Include="System.Xml.ReaderWriter" />
+    <Reference Include="System.IO" />
+    <Reference Include="System.Resources.ResourceManager" />
+    <Reference Include="System.Collections" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Microsoft\Office\Server\ReputationModel\Reputation.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\IdentifierEncoding.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicroBlogEntity.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicroBlogEntityCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicroBlogEntityType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicroBlogType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedAttachmentStore.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedContentFormattingOptions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedData.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataCollectionPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataLink.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataLinkCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataLinkType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedDataQuery.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedLink.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedLinkAction.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedLinkActionKind.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedLinkType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedManagerPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPost.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostAttributes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostDefinition.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostDefinitionManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostDefinitionNameCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostDefinitionNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostOptionCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostOptions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPostSecurityAttributes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedPublishedFeedType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedRetrievalOptions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedSortOrder.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedStatusCode.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedStore.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedThread.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedThreadCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedUserPostCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Microfeed\MicrofeedUserPosts.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialActor.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialActorInfo.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialActorType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialActorTypes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialAnnouncementManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialAttachment.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialAttachmentAction.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialAttachmentActionKind.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialAttachmentKind.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialDataItem.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialDataItemType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialDataOverlay.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialDataOverlayType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialExceptionDetails.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeed.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeedAttributes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeedManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeedManagerPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeedOptions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeedSortOrder.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFeedType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFollowingManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFollowingManagerPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialFollowResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialLink.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPost.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostActorInfo.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostAttributes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostCreationData.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostDefinitionData.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostDefinitionDataItem.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostDefinitionDataItemType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostReference.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialPostType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestActor.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestActorPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestFeed.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestFeedManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestFeedPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestFollowingManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestFollowingManagerPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestPostCreationData.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestThread.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialRestThreadPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialStatusCode.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialThread.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialThreadAttributes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Social\SocialThreadType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\ChangeTypes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedContent.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedContentExceptionCode.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedContentPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedContentQueryOptions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedItem.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedItemData.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedItemDataPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedItemType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowedStatus.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\FollowResultType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\HashTag.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\HashTagCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\ObjectTypes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PeopleManager.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PeopleManagerPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PersonalSiteCapabilities.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PersonalSiteCreationPriority.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PersonalSiteInstantiationState.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PersonProperties.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\PersonPropertiesPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\ProfileImageStore.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\ProfileLoader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\ScriptTypeFactory.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\SocialDataStoreExceptionCode.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\UserProfile.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\UserProfileObjectPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\UserProfilePropertiesForUser.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\UserProfilePropertiesForUserPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\UserProfiles\UserProfilePropertyNames.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\Portable\$(TargetFrameworkVersion)\Microsoft.Portable.CSharp.targets" />
+</Project>

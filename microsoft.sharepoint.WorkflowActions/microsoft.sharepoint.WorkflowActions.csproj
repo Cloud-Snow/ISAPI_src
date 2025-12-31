@@ -1,0 +1,102 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.SharePoint.WorkflowActions</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CheckInItemActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CheckOutItemActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CompleteTask.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CopyItemActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CreateItemActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CreateTask.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.CreateTaskWithContentType.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.DelayForActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.DelayUntilActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.DeleteItemActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.DeleteTask.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.EnableWorkflowModification.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.LogToHistoryListActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemAttachmentAdded.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemAttachmentDeleted.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemChanged.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCheckedIn.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCheckedOut.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCreated.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemDeleted.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemFileConverted.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemFileMoved.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnItemUncheckedOut.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskChanged.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskCreated.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskDeleted.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowActivated.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowItemChanged.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowItemDeleted.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowModified.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.RollbackTask.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.SendEmail.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.SetFieldActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.SetModerationStatusActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.SetState.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.UpdateAllTasks.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.UpdateItemActivity.bmp" />
+    <None Remove="Microsoft.SharePoint.WorkflowActions.Resources.UpdateTask.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CheckInItemActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CheckInItemActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CheckOutItemActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CheckOutItemActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CompleteTask.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CompleteTask.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CopyItemActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CopyItemActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CreateItemActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CreateItemActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CreateTask.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CreateTask.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.CreateTaskWithContentType.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.CreateTaskWithContentType.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.DelayForActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.DelayForActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.DelayUntilActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.DelayUntilActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.DeleteItemActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.DeleteItemActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.DeleteTask.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.DeleteTask.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.EnableWorkflowModification.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.EnableWorkflowModification.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.LogToHistoryListActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.LogToHistoryListActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemAttachmentAdded.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemAttachmentAdded.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemAttachmentDeleted.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemAttachmentDeleted.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemChanged.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemChanged.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCheckedIn.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCheckedIn.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCheckedOut.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCheckedOut.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCreated.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemCreated.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemDeleted.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemDeleted.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemFileConverted.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemFileConverted.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemFileMoved.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemFileMoved.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnItemUncheckedOut.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnItemUncheckedOut.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskChanged.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskChanged.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskCreated.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskCreated.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskDeleted.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnTaskDeleted.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowActivated.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowActivated.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowItemChanged.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowItemChanged.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowItemDeleted.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowItemDeleted.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowModified.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.OnWorkflowModified.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.RollbackTask.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.RollbackTask.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.SendEmail.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.SendEmail.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.SetFieldActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.SetFieldActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.SetModerationStatusActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.SetModerationStatusActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.SetState.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.SetState.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.UpdateAllTasks.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.UpdateAllTasks.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.UpdateItemActivity.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.UpdateItemActivity.bmp" />
+    <EmbeddedResource Include="Microsoft.SharePoint.WorkflowActions.Resources.UpdateTask.bmp" LogicalName="Microsoft.SharePoint.WorkflowActions.Resources.UpdateTask.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Workflow.ComponentModel" />
+    <Reference Include="System.Workflow.Activities" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Workflow.Runtime" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.BusinessData" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+  </ItemGroup>
+</Project>

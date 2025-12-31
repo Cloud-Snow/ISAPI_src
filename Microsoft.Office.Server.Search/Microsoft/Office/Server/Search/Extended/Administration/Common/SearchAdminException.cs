@@ -1,0 +1,57 @@
+namespace Microsoft.Office.Server.Search.Extended.Administration.Common;
+
+internal enum SearchAdminException
+{
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_KeywordExists")]
+	FSAdmin_Exception_KeywordExists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_DuplicateKeyword")]
+	FSAdmin_Exception_DuplicateKeyword,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_BestBetExists")]
+	FSAdmin_Exception_BestBetExists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_SynonymExists")]
+	FSAdmin_Exception_SynonymExists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedSaveKeyword")]
+	FSAdmin_Exception_FailedSaveKeyword,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedSaveSynonyms")]
+	FSAdmin_Exception_FailedSaveSynonyms,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedSaveBestBetOrder")]
+	FSAdmin_Exception_FailedSaveBestBetOrder,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetKeywordList")]
+	FSAdmin_Exception_FailedGetKeywordList,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetKeyword")]
+	FSAdmin_Exception_FailedGetKeyword,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetBestBet")]
+	FSAdmin_Exception_FailedGetBestBet,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_DeleteBestBet")]
+	FSAdmin_Exception_DeleteBestBet,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_DeleteBoost")]
+	FSAdmin_Exception_DeleteBoost,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_DeleteDemotion")]
+	FSAdmin_Exception_DeleteDemotion,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_DeleteFeaturedContent")]
+	FSAdmin_Exception_DeleteFeaturedContent,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_OneWaySynonym")]
+	FSAdmin_Exception_OneWaySynonym,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_TwoWaySynonym")]
+	FSAdmin_Exception_TwoWaySynonym,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_KeywordBoost_Exists")]
+	FSAdmin_Exception_KeywordBoost_Exists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_KeywordDemotion_Exists")]
+	FSAdmin_Exception_KeywordDemotion_Exists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_SiteBoost_Exists")]
+	FSAdmin_Exception_SiteBoost_Exists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_SiteDemotion_Exists")]
+	FSAdmin_Exception_SiteDemotion_Exists,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetSiteBoost")]
+	FSAdmin_Exception_FailedGetSiteBoost,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetSiteDemotion")]
+	FSAdmin_Exception_FailedGetSiteDemotion,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetKeywordBoost")]
+	FSAdmin_Exception_FailedGetKeywordBoost,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_FailedGetKeywordDemotion")]
+	FSAdmin_Exception_FailedGetKeywordDemotion,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSADMIN_Keyword_Save_Err_Msg")]
+	FSADMIN_Keyword_Save_Err_Msg,
+	[Microsoft.Office.Server.Search.Extended.Administration.Common.SearchAdminException("FSAdmin_Exception_NoException")]
+	FSAdmin_Exception_NoException
+}

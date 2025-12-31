@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{982CD920-9A52-4BC1-9DAB-AC9C244759B9}</ProjectGuid>
+    <ProjectTypeGuids>{786C830F-07A1-408B-BD7F-6EE04809D6DB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Library</OutputType>
+    <LangVersion>14.0</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Microsoft.Sharepoint.Client.Publishing.Portable</AssemblyName>
+    <TargetFrameworkIdentifier>.NETPortable</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Profile78</TargetFrameworkProfile>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint.Client.Runtime.Portable" />
+    <Reference Include="System.Runtime" />
+    <Reference Include="Microsoft.SharePoint.Client.Portable" />
+    <Reference Include="System.Xml.ReaderWriter" />
+    <Reference Include="Microsoft.SharePoint.Client.Taxonomy.Portable" />
+    <Reference Include="System.Resources.ResourceManager" />
+    <Reference Include="System.Collections" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\AddinPlugin.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\AddinPluginPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\AddinSettings.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\AddinSettingsPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\CustomizableString.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\CustomizableStringPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\DesignPackage.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\DesignPackageInfo.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\ImageRendition.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationLinkType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTerm.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermObjectPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermProviderNameCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSet.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSetItem.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSetItemObjectPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSetItemPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSetPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSetView.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\NavigationTermSetViewPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\StandardNavigationSettings.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\StandardNavigationSettingsPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\StandardNavigationSource.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\TaxonomyNavigation.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\WebNavigationSettings.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\WebNavigationSettingsObjectPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Navigation\WebNavigationSettingsPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\PageLayoutCreationInformation.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\PublishingPage.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\PublishingPageInformation.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\PublishingSite.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\PublishingWeb.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\PublishingWebObjectPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\ScheduledItem.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\ScheduledItemObjectPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\ScheduledItemPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\ScriptTypeFactory.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\SiteImageRenditions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\SiteServicesAddins.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\VariationLabel.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\VariationLabelPropertyNames.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Publishing\Variations.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\Portable\$(TargetFrameworkVersion)\Microsoft.Portable.CSharp.targets" />
+</Project>

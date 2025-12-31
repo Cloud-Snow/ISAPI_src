@@ -1,0 +1,16 @@
+using System;
+using System.Collections.Generic;
+using System.Security.Permissions;
+using Microsoft.SharePoint.Security;
+
+namespace Microsoft.SharePoint.Administration;
+
+[SharePointPermission(SecurityAction.InheritanceDemand, ObjectModel = true)]
+[SharePointPermission(SecurityAction.LinkDemand, ObjectModel = true)]
+public interface IServiceEndpoint
+{
+	/// <returns>Returns <see cref="T:System.Uri" />.</returns>
+	Uri Uri { get; }
+
+	IEnumerable<Uri> ListenUris { get; }
+}

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.DocumentManagement</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.SharePoint.Publishing" />
+    <Reference Include="Microsoft.Sharepoint.Sandbox" />
+    <Reference Include="Microsoft.Office.Server.UserProfiles" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="Microsoft.SharePoint.Taxonomy" />
+    <Reference Include="Microsoft.Office.Server.Search" />
+    <Reference Include="Microsoft.SharePoint.Client.ServerRuntime" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.Web.CommandUI" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+    <Reference Include="Microsoft.Office.Server.Search.Applications" />
+  </ItemGroup>
+</Project>

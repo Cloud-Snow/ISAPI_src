@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Server.Search.Applications</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.Office.Server.Search" />
+    <Reference Include="Microsoft.Ceres.InteractionEngine.Processing.BuiltIn" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="System.Data" />
+    <Reference Include="Microsoft.Ceres.External.ContentApi" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.Ceres.NlpBase.RichTypes" />
+    <Reference Include="Microsoft.SharePoint.Client.ServerRuntime" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.Ceres.Common.Utils" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.Util" />
+    <Reference Include="Newtonsoft.Json" />
+    <Reference Include="Microsoft.Ceres.Flighting" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Microsoft.IdentityModel" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="Microsoft.CobaltCore" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+    <Reference Include="Microsoft.IdentityModel.Clients.ActiveDirectory" />
+    <Reference Include="System.IdentityModel.Tokens.Jwt" />
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+</Project>

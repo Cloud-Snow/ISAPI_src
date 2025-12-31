@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.SharePoint.Search.Extended.Administration</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net35</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint.Search.Extended.Administration.Common" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Management.Automation" />
+    <Reference Include="Microsoft.SharePoint.Search.Extended.Administration.ResourceStorage" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.SharePoint.Security">
+      <HintPath>..\..\_tmp_ISAPI\Microsoft.SharePoint.Security.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

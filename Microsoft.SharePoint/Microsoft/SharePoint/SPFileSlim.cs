@@ -1,0 +1,49 @@
+using System;
+using System.IO;
+using Microsoft.SharePoint.Library;
+
+namespace Microsoft.SharePoint;
+
+internal class SPFileSlim
+{
+	private Guid m_siteId;
+
+	private Guid m_docId;
+
+	private string m_fileUrl;
+
+	private SPFileLevel m_level;
+
+	private int m_histVer;
+
+	private string m_databaseName;
+
+	internal string DatabaseName => m_databaseName;
+
+	internal Guid SiteId => m_siteId;
+
+	internal Guid DocId => m_docId;
+
+	internal SPFileLevel Level => m_level;
+
+	internal int HistVersion => m_histVer;
+
+	internal string ServerRelativeUrl => m_fileUrl;
+
+	internal SPFileSlim(string databaseName, Guid siteId, Guid docId, string fileUrl, SPFileLevel level, int histVersion)
+	{
+		m_databaseName = databaseName;
+		m_siteId = siteId;
+		m_docId = docId;
+		m_fileUrl = fileUrl;
+		m_level = level;
+		m_histVer = histVersion;
+	}
+
+	public Stream OpenBinaryStream(OpenBinaryFlags options)
+	{
+		SPVirusCheckStatus virusStatus;
+		string virusMessage;
+		return SPFile.GetAnyFileStream(m_siteId, m_fileUrl, m_docId, (byte)m_level, m_histVer, options, throwOnVirusFound: false, out virusStatus, out virusMessage);
+	}
+}

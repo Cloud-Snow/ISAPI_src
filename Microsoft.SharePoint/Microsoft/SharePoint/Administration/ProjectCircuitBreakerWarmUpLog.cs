@@ -1,0 +1,41 @@
+using System.Collections.Generic;
+
+namespace Microsoft.SharePoint.Administration;
+
+internal class ProjectCircuitBreakerWarmUpLog : SPSimpleUsageEvent
+{
+	internal string MachineName;
+
+	internal string TenantHost;
+
+	internal string IncomingUrl;
+
+	public ProjectCircuitBreakerWarmUpLog(string pMachineName, string pTenantHost, string pIncomingUrl)
+	{
+		MachineName = pMachineName;
+		TenantHost = pTenantHost;
+		IncomingUrl = pIncomingUrl;
+	}
+
+	internal ProjectCircuitBreakerWarmUpLog()
+	{
+	}
+
+	public override void WriteLog()
+	{
+		Dictionary<string, object> dictionary = new Dictionary<string, object>();
+		dictionary.Add("MachineName", MachineName);
+		dictionary.Add("TenantHost", TenantHost);
+		dictionary.Add("IncomingUrl", IncomingUrl);
+		SPSimpleUsageEventLog.WriteLog("ProjectCircuitBreakerWarmUpLog", dictionary);
+	}
+
+	public static void WriteLog(string pMachineName, string pTenantHost, string pIncomingUrl)
+	{
+		Dictionary<string, object> dictionary = new Dictionary<string, object>();
+		dictionary.Add("MachineName", pMachineName);
+		dictionary.Add("TenantHost", pTenantHost);
+		dictionary.Add("IncomingUrl", pIncomingUrl);
+		SPSimpleUsageEventLog.WriteLog("ProjectCircuitBreakerWarmUpLog", dictionary);
+	}
+}

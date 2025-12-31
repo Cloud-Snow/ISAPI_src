@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.SharePoint.ClientExtensions</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Microsoft.Office.SharePoint.ClientExtensions.PackageGeneration.js" />
+    <EmbeddedResource Include="Microsoft.Office.SharePoint.ClientExtensions.PackageGeneration.js" LogicalName="Microsoft.Office.SharePoint.ClientExtensions.PackageGeneration.js" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.BusinessData" />
+    <Reference Include="Microsoft.Office.Server.UI" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="Microsoft.Office.Server.UserProfiles" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.Build.Tasks.v4.0" />
+    <Reference Include="Microsoft.Office.SecureStoreService" />
+    <Reference Include="Microsoft.SharePoint.Portal" />
+    <Reference Include="System.Data" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="Microsoft.Web.CommandUI" />
+  </ItemGroup>
+</Project>

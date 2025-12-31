@@ -1,0 +1,36 @@
+namespace AbsBlobStore;
+
+internal enum ErrorCodes : uint
+{
+	Nil,
+	Unknown,
+	BlobNotFound,
+	PartitionNotFound,
+	ContainersPerPartitionExceedNumberOfContainers,
+	InvalidSerialization,
+	AttemptToOverwriteExistingBlob,
+	GenericBlobDownloadError,
+	GenericBlobUploadError,
+	BlobEncryptionError,
+	BlobDecryptionError,
+	ContentMD5Mismatch,
+	OperationCancelled,
+	GenericPreExecuteError,
+	GenericPostExecuteError,
+	CannotCopyFarData,
+	IncorrectHostContainerConfig,
+	GenericBlobDeletionError,
+	AttemptToDeleteAlreadyDeletedBlob,
+	ReadAlreadyDeletedBlob,
+	GenericPartitionDeleteError,
+	FailedUploadConsistencyCheck,
+	MismatchContainerIndexInGroup,
+	OperationTimedOut,
+	DidnotComplete,
+	OperationPending,
+	ValueInaccessibleBecauseOperationFailed,
+	ReadOnlyConfigUpdateFailed,
+	ContainerMismatchForUpdate,
+	ConnectionError,
+	GenericWebException
+}

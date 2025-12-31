@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Server.UserProfiles</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.Office.Server.UI" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="Microsoft.SharePoint.Client.ServerRuntime" />
+    <Reference Include="Microsoft.SharePoint.Taxonomy" />
+    <Reference Include="Microsoft.SharePoint.PowerShell" />
+    <Reference Include="System.ServiceModel.Activation" />
+    <Reference Include="Microsoft.Office.Server.UserProfiles.Synchronization" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.DirectoryServices.Protocols" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.Office.Server.Directory" />
+    <Reference Include="Microsoft.SharePoint.Client.UserProfiles" />
+    <Reference Include="Microsoft.SharePoint.Client" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="Microsoft.SharePoint.Client.Runtime" />
+    <Reference Include="Microsoft.Office.Server.Search" />
+    <Reference Include="Microsoft.ResourceManagement" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="Microsoft.IdentityModel" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="System.Management.Automation" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="Microsoft.Office.Server.Directory.SharePointInterface" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,67 @@
+using System;
+using System.Management.Automation;
+using System.Security.Permissions;
+using Microsoft.Office.Server.Internal.Resources;
+using Microsoft.SharePoint.Administration;
+using Microsoft.SharePoint.PowerShell;
+
+namespace Microsoft.Office.Server.Administration;
+
+[Cmdlet("Set", "SPStateServiceApplication", SupportsShouldProcess = true)]
+[PermissionSet(SecurityAction.LinkDemand, Name = "FullTrust")]
+internal sealed class SetStateServiceApplicationCmdlet : SPSetCmdletBase<StateServiceApplication>
+{
+	private SPStateServiceApplicationPipeBind _identity;
+
+	private string _name;
+
+	[Parameter(Mandatory = true, ValueFromPipeline = true, ValueFromPipelineByPropertyName = true, Position = 0)]
+	public SPStateServiceApplicationPipeBind Identity
+	{
+		get
+		{
+			return _identity;
+		}
+		set
+		{
+			_identity = value;
+		}
+	}
+
+	[Parameter(Mandatory = false)]
+	public string Name
+	{
+		get
+		{
+			return _name;
+		}
+		set
+		{
+			_name = value;
+		}
+	}
+
+	protected override bool RequireUserFarmAdmin()
+	{
+		return true;
+	}
+
+	protected override void UpdateDataObject()
+	{
+		string errorMessage = null;
+		base.DataObject = Identity.Read();
+		if (base.DataObject == null)
+		{
+			ThrowTerminatingError(new ArgumentException(StringResourceManager.GetString("ObjectNotFound"), "Identity"), ErrorCategory.InvalidArgument, this);
+		}
+		if (Name != base.DataObject.Name && !StateService.GetService(SPFarm.Local).ValidateNewServiceApplicationName(Name, ref errorMessage))
+		{
+			ThrowTerminatingError(new ArgumentException(errorMessage, "Name"), ErrorCategory.InvalidArgument, this);
+		}
+		if (Name != null)
+		{
+			base.DataObject.Name = Name;
+			base.DataObject.Update();
+		}
+	}
+}

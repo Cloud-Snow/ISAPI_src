@@ -1,0 +1,25 @@
+using System;
+using System.Diagnostics;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using System.Security;
+
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyTrademark("")]
+[assembly: InternalsVisibleTo("DynamicProxyGenAssembly2, PublicKey=0024000004800000940000000602000000240000525341310004000001000100c547cac37abd99c8db225ef2f6c8a3602f3b3606cc9891605d02baa56104f4cfc0734aa39b93bf7852f7d9266654753cc297e7d2edfe0bac1cdcf9f717241550e0a7b191195b7667bb4f64bcb8e2121380fd1d9d46ad2d92d2d15605093924cceaf74c4861eff62abf69b9291ed0a340e113be11e6a7d3113e92484cf7045cc7")]
+[assembly: AssemblyTitle("Microsoft FAST Search Server 2010 for SharePoint")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyCompany("Microsoft Corporation")]
+[assembly: AssemblyProduct("Microsoft FAST Search Server 2010 for SharePoint")]
+[assembly: AssemblyCopyright("© 2010 Microsoft Corporation. All Rights Reserved.")]
+[assembly: ComVisible(false)]
+[assembly: Guid("05bf4a8e-a8df-46be-9735-0dff9b2582bc")]
+[assembly: AssemblyFileVersion("14.0.281.0")]
+[assembly: AllowPartiallyTrustedCallers]
+[assembly: SecurityCritical]
+[assembly: CLSCompliant(true)]
+[assembly: InternalsVisibleTo("Microsoft.SharePoint.Search.Extended.Administration.ResourceStorageTest, PublicKey=0024000004800000940000000602000000240000525341310004000001000100afd4a0e7724151d5dd52cb23a30ded7c0091cc01cfe94b2bcd85b3f4eee3c4d8f6417bff763763a996d6b2dfc1e7c29bcfb8299779df8785cde2c168ceee480e570725f2468e782a9c2401302cf6dc17e119118ed2011937bae9698357ad21e8b6dfb40475d16e87eb03c744a5d32899a0dbc596a6b2cfa1e509be5fbd09facf")]
+[assembly: InternalsVisibleTo("Microsoft.SharePoint.Search.Extended.Administration.ResourceStorageTest, PublicKey=00240000048000009400000006020000002400005253413100040000010001004b9557928117516caa752131616bd61297f3182d91fb5fd17e9ca4fbab0befe1c301506dbe51c0d2151ec136f526fcfb3579e8a0a97167ad7ba8201832c9111036ee83549c219dc2070b9f6e308c3cb5b2d46c67a4fd366d18d8054d72c21d023d341fa686565549419a64c4b461898d468676e1403d3bef1a131cb616bebfd7")]
+[assembly: InternalsVisibleTo("Rhino.Mocks, PublicKey=00240000048000009400000006020000002400005253413100040000010001009d1cf4b75b7218b141ac64c15450141b1e5f41f6a302ac717ab9761fa6ae2c3ee0c354c22d0a60ac59de41fa285d572e7cf33c320aa7ff877e2b7da1792fcc6aa4eb0b4d8294a2f74cb14d03fb9b091f751d6dc49e626d74601692c99eab7718ed76a40c36d39af842be378b677e6e4eae973f643d7065241ad86ecc156d81ab")]
+[assembly: AssemblyVersion("14.0.0.0")]

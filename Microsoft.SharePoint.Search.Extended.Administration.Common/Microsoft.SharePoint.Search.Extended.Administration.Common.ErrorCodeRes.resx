@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="KeywordExistsAsSynonymError" xml:space="preserve"><value>e303</value></data>
+  <data name="NumericRefinerMPReferenceDoesNotExistError" xml:space="preserve"><value>e815</value></data>
+  <data name="FullTextIndexIsNotDeletableError" xml:space="preserve"><value>e509</value></data>
+  <data name="IllegalFallbackRef" xml:space="preserve"><value>e553</value></data>
+  <data name="CollectionNameInvalidError" xml:space="preserve"><value>e213</value></data>
+  <data name="RefinerMPModifierReferenceNotQueryable" xml:space="preserve"><value>e889</value></data>
+  <data name="InvalidOperationError" xml:space="preserve"><value>e541</value></data>
+  <data name="InvalidDocumentProcessingPipelineName" xml:space="preserve"><value>e214</value></data>
+  <data name="PersistedDictionaryDoesNotExistError" xml:space="preserve"><value>e401</value></data>
+  <data name="CannotDeleteFullTextIndexRankComponentError" xml:space="preserve"><value>e521</value></data>
+  <data name="RankProfileIsDefaultError" xml:space="preserve"><value>e531</value></data>
+  <data name="UnableToResumeFeedingError" xml:space="preserve"><value>e206</value></data>
+  <data name="InvalidFullTextIndexNameError" xml:space="preserve"><value>e820</value></data>
+  <data name="ReservedManagedPropertyNameError" xml:space="preserve"><value>e833</value></data>
+  <data name="ResourceNameNotIncludedInResponseError" xml:space="preserve"><value>e709</value></data>
+  <data name="RankFieldWeightNotMappedToFullTextIndexError" xml:space="preserve"><value>e886</value></data>
+  <data name="CreateQualityComponentError" xml:space="preserve"><value>e527</value></data>
+  <data name="UnsupportedSortField" xml:space="preserve"><value>e101</value></data>
+  <data name="NoMPRefForFreshnessError" xml:space="preserve"><value>e872</value></data>
+  <data name="KeywordExpressionNotNodeUsageError" xml:space="preserve"><value>e311</value></data>
+  <data name="UnableToDeletePropsetCategoryMappingError" xml:space="preserve"><value>e547</value></data>
+  <data name="InvalidNumericRefinerResolutionError" xml:space="preserve"><value>e812</value></data>
+  <data name="InvalidDivisorForNumericRefinerError" xml:space="preserve"><value>e813</value></data>
+  <data name="DuplidatERefinerNameIndexProfileError" xml:space="preserve"><value>e807</value></data>
+  <data name="CannotRetrieveCollectionsError" xml:space="preserve"><value>e208</value></data>
+  <data name="InvalidManagedPropertyBoostWeightError" xml:space="preserve"><value>e874</value></data>
+  <data name="FallBackRefNotInResultError" xml:space="preserve"><value>e841</value></data>
+  <data name="CannotAddCollectionError" xml:space="preserve"><value>e207</value></data>
+  <data name="InvalidMPImportanceLevelMappingError" xml:space="preserve"><value>e847</value></data>
+  <data name="RankProfileDoesNotExistsError" xml:space="preserve"><value>e530</value></data>
+  <data name="ErrorInConfigServerCommunication" xml:space="preserve"><value>e552</value></data>
+  <data name="CollectionNameTooLongError" xml:space="preserve"><value>e205</value></data>
+  <data name="QualityWeightMPNotExistsOrWrongTypeError" xml:space="preserve"><value>e859</value></data>
+  <data name="RefinerMPReferenceDoesNotExistError" xml:space="preserve"><value>e810</value></data>
+  <data name="QualityComponentDoesNotExistsError" xml:space="preserve"><value>e524</value></data>
+  <data name="ReservedResultNameError" xml:space="preserve"><value>e802</value></data>
+  <data name="DeleteFullTextIndexMappingError" xml:space="preserve"><value>e532</value></data>
+  <data name="MultipleOccsMPReferenceResultViewError" xml:space="preserve"><value>e804</value></data>
+  <data name="CannotDeletePropsetCategoryMappings" xml:space="preserve"><value>e511</value></data>
+  <data name="CreateFullTextIndexRankComponentError" xml:space="preserve"><value>e528</value></data>
+  <data name="ResourceTypeNotIncludedInResponseError" xml:space="preserve"><value>e710</value></data>
+  <data name="FreshnessInvalidResolutionError" xml:space="preserve"><value>e873</value></data>
+  <data name="CannotUpdateCollectionError" xml:space="preserve"><value>e210</value></data>
+  <data name="ReservedKeywordTerm" xml:space="preserve"><value>e318</value></data>
+  <data name="FullTextIndexNameCollisionError" xml:space="preserve"><value>e818</value></data>
+  <data name="InvalidProximityWeightError" xml:space="preserve"><value>e880</value></data>
+  <data name="CannotCreateCrawledProperty" xml:space="preserve"><value>e510</value></data>
+  <data name="RefinerContainsTooManyMPModifiersError" xml:space="preserve"><value>e808</value></data>
+  <data name="CrawledPropertyMappingDisallowedError" xml:space="preserve"><value>e542</value></data>
+  <data name="KeywordAlreadyExistsError" xml:space="preserve"><value>e304</value></data>
+  <data name="IndexingEngineError" xml:space="preserve"><value>e212</value></data>
+  <data name="InvalidPipelineName" xml:space="preserve"><value>e203</value></data>
+  <data name="CannotCreateManagedPropertyBoostComponent" xml:space="preserve"><value>e550</value></data>
+  <data name="FullTextIndexAlreadyExistsError" xml:space="preserve"><value>e507</value></data>
+  <data name="CannotDeleteQualityComponetError" xml:space="preserve"><value>e525</value></data>
+  <data name="PropsetAlreadHasCateogryMappingError" xml:space="preserve"><value>e503</value></data>
+  <data name="LastModifiedNotIncludedInResponseError" xml:space="preserve"><value>e708</value></data>
+  <data name="InvalidManagedPropertyReferenceError" xml:space="preserve"><value>e533</value></data>
+  <data name="DeploymentError" xml:space="preserve"><value>e109</value></data>
+  <data name="InvalidIntervalsForNumericRefinerError" xml:space="preserve"><value>e814</value></data>
+  <data name="MultipleManagedPropertyFullTextIndexRankError" xml:space="preserve"><value>e883</value></data>
+  <data name="CrawledPropertyDoesNotExistsError" xml:space="preserve"><value>e517</value></data>
+  <data name="InvalidPersistedDictionaryNameError" xml:space="preserve"><value>e406</value></data>
+  <data name="TooManyMPRefInFullTextIndexError" xml:space="preserve"><value>e821</value></data>
+  <data name="CannotSetPropsetCategoryMappings" xml:space="preserve"><value>e512</value></data>
+  <data name="RefinerConfigurationDoesNotExistsError" xml:space="preserve"><value>e506</value></data>
+  <data name="InvalidQualityWeightError" xml:space="preserve"><value>e857</value></data>
+  <data name="NoPipelineExistsError" xml:space="preserve"><value>e202</value></data>
+  <data name="ResourceCheckExistenceError" xml:space="preserve"><value>e706</value></data>
+  <data name="InvalidManagedPropertySummaryTypeError" xml:space="preserve"><value>e544</value></data>
+  <data name="InvalidResultViewPropertyReferenceError" xml:space="preserve"><value>e803</value></data>
+  <data name="RecordNotExistsError" xml:space="preserve"><value>e306</value></data>
+  <data name="CrawledPropertyMappingAlreadyExistError" xml:space="preserve"><value>e537</value></data>
+  <data name="ManagedPropertyNotTypeTextError" xml:space="preserve"><value>e546</value></data>
+  <data name="InvalidManagedTypeValueError" xml:space="preserve"><value>e534</value></data>
+  <data name="MiddlewareResolveError" xml:space="preserve"><value>e105</value></data>
+  <data name="InvalidFullTextIndexRankProfileReferenceError" xml:space="preserve"><value>e879</value></data>
+  <data name="RankProfileAlreadyExistsError" xml:space="preserve"><value>e526</value></data>
+  <data name="ManagedPropertyDoesNotExistError" xml:space="preserve"><value>e501</value></data>
+  <data name="FreshnessMPRefDoesNotExistError" xml:space="preserve"><value>e870</value></data>
+  <data name="AuthorityWeightMPRefNotInFullTextIndexError" xml:space="preserve"><value>e862</value></data>
+  <data name="InvalidRefinerNameIndexProfileError" xml:space="preserve"><value>e806</value></data>
+  <data name="FreshnessMPRefWrongTypeError" xml:space="preserve"><value>e871</value></data>
+  <data name="FallBackReferenceNotExistsError" xml:space="preserve"><value>e840</value></data>
+  <data name="PersistedDictionaryEntryAlreadyExistsError" xml:space="preserve"><value>e405</value></data>
+  <data name="NonUniqueRankProfileNameError" xml:space="preserve"><value>e851</value></data>
+  <data name="InvalidFullTextIndexMappingNoLocalFieldsError" xml:space="preserve"><value>e845</value></data>
+  <data name="InternalPropertyNamingConflictError" xml:space="preserve"><value>e836</value></data>
+  <data name="IllegalLemmatizeValueForType" xml:space="preserve"><value>e551</value></data>
+  <data name="InvalidManagedPropertyNameError" xml:space="preserve"><value>e834</value></data>
+  <data name="SearchSettingGroupDoesNotExistError" xml:space="preserve"><value>e309</value></data>
+  <data name="ContextExpressionMissingRootError" xml:space="preserve"><value>e315</value></data>
+  <data name="NonEvenManagedPropertyBoostFormatError" xml:space="preserve"><value>e877</value></data>
+  <data name="PromotedItemAlreadyExistsError" xml:space="preserve"><value>e319</value></data>
+  <data name="DuplicateManagedPropertyNameError" xml:space="preserve"><value>e835</value></data>
+  <data name="InvalidFieldSepLengthInFullTextIndexError" xml:space="preserve"><value>e826</value></data>
+  <data name="ManagedPropertyBoostRefsUknownMPError" xml:space="preserve"><value>e875</value></data>
+  <data name="CannotFindFileError" xml:space="preserve"><value>e600</value></data>
+  <data name="CollectionDoesNotExistError" xml:space="preserve"><value>e216</value></data>
+  <data name="RefinerMPReferenceNotQueryable" xml:space="preserve"><value>e890</value></data>
+  <data name="MissingImportanceLevelsError" xml:space="preserve"><value>e888</value></data>
+  <data name="VariableNotSet" xml:space="preserve"><value>e104</value></data>
+  <data name="CannotReadFileContentError" xml:space="preserve"><value>e601</value></data>
+  <data name="FullTextIndexRankComponentDoesNotExistsError" xml:space="preserve"><value>e520</value></data>
+  <data name="NonExistentManagedPropertyRefInFullTextIndexError" xml:space="preserve"><value>e822</value></data>
+  <data name="UnableToGetCrawledPropertyError" xml:space="preserve"><value>e513</value></data>
+  <data name="SchemaColdUpdateRequired" xml:space="preserve"><value>e543</value></data>
+  <data name="InvalidContextWeightError" xml:space="preserve"><value>e881</value></data>
+  <data name="QueryAuthorityMPRefNotInFullTextIndexMappingsError" xml:space="preserve"><value>e866</value></data>
+  <data name="MultipleDefaultFullTextIndexesError" xml:space="preserve"><value>e819</value></data>
+  <data name="PersistedDictionaryEntryNotFoundError" xml:space="preserve"><value>e404</value></data>
+  <data name="CategoryDoesNotExistsError" xml:space="preserve"><value>e518</value></data>
+  <data name="InvalidFreshnessWeightError" xml:space="preserve"><value>e869</value></data>
+  <data name="CannotDeleteManagedPropertyComponentError" xml:space="preserve"><value>e523</value></data>
+  <data name="ManagedPropertyBoostComponentDoesNotExistsError" xml:space="preserve"><value>e522</value></data>
+  <data name="RefinerModifierMPReferenceDoesNotExistError" xml:space="preserve"><value>e811</value></data>
+  <data name="ManagedPropertySubstringSettingUnmappableError" xml:space="preserve"><value>e548</value></data>
+  <data name="ResourceDeleteError" xml:space="preserve"><value>e703</value></data>
+  <data name="SynonymExistsAsKeywordError" xml:space="preserve"><value>e308</value></data>
+  <data name="MultipleMPLocalFieldRefInFullTextIndexError" xml:space="preserve"><value>e828</value></data>
+  <data name="InvalidSubstringValueForFullTextIndexError" xml:space="preserve"><value>e832</value></data>
+  <data name="SearchSettingDoesNotExistsError" xml:space="preserve"><value>e317</value></data>
+  <data name="ResourceGetTimestampError" xml:space="preserve"><value>e704</value></data>
+  <data name="SearchSettingAlreadyExistsError" xml:space="preserve"><value>e312</value></data>
+  <data name="InvalidDrillLevelInFullTextIndexError" xml:space="preserve"><value>e830</value></data>
+  <data name="QueryAuthorityMPRefWrongTypeError" xml:space="preserve"><value>e867</value></data>
+  <data name="InvalidImportanceLevelInFullTextIndexError" xml:space="preserve"><value>e825</value></data>
+  <data name="InvalidCollectionName" xml:space="preserve"><value>e201</value></data>
+  <data name="MiddlewareCallError" xml:space="preserve"><value>e106</value></data>
+  <data name="NoAuthorityMPRefError" xml:space="preserve"><value>e868</value></data>
+  <data name="InvalidRankFieldWeightError" xml:space="preserve"><value>e887</value></data>
+  <data name="InvalidRankProfileNameCaseError" xml:space="preserve"><value>e850</value></data>
+  <data name="NotCompaitbleManagedPropertyRefInFullTextIndexError" xml:space="preserve"><value>e823</value></data>
+  <data name="InvalidStopWordThresholdError" xml:space="preserve"><value>e853</value></data>
+  <data name="InvalidPositionStopWordThresholdError" xml:space="preserve"><value>e854</value></data>
+  <data name="InvalidFullTextIndexManagedPropertyWeightError" xml:space="preserve"><value>e882</value></data>
+  <data name="InvalidDateTimeResolutionTypeValueError" xml:space="preserve"><value>e540</value></data>
+  <data name="DatabaseMetaDataMissing" xml:space="preserve"><value>e108</value></data>
+  <data name="InvalidPropsetError" xml:space="preserve"><value>e535</value></data>
+  <data name="RankProfileManagedPropertyNameOverlapError" xml:space="preserve"><value>e852</value></data>
+  <data name="SynonymAlreadyExistsError" xml:space="preserve"><value>e314</value></data>
+  <data name="InvalidLocalFieldImportanceLevelInFullTextIndexError" xml:space="preserve"><value>e829</value></data>
+  <data name="DuplicateFullTextIndexMappingError" xml:space="preserve"><value>e846</value></data>
+  <data name="SearchSettingGroupAlreadyExistsError" xml:space="preserve"><value>e310</value></data>
+  <data name="FullTextIndexDoesNotExistsError" xml:space="preserve"><value>e508</value></data>
+  <data name="InvalidManagedPropertyBoostFormatError" xml:space="preserve"><value>e876</value></data>
+  <data name="InvalidManagedPropertyBoostAmountError" xml:space="preserve"><value>e878</value></data>
+  <data name="InvalidParameterSet" xml:space="preserve"><value>e539</value></data>
+  <data name="InvalidSubstringValueForMPError" xml:space="preserve"><value>e842</value></data>
+  <data name="ResultNameCasingError" xml:space="preserve"><value>e801</value></data>
+  <data name="PersistedDictionaryAlreadyExistsError" xml:space="preserve"><value>e402</value></data>
+  <data name="ResourceUploadError" xml:space="preserve"><value>e701</value></data>
+  <data name="FullTextIndexRefToQueryAuthorityError" xml:space="preserve"><value>e885</value></data>
+  <data name="InvalidQueryAuthorityWeightError" xml:space="preserve"><value>e865</value></data>
+  <data name="NoMPRefForAuthorityWeightError" xml:space="preserve"><value>e864</value></data>
+  <data name="SynonymExistsAsSynonymForAnotherKeywordError" xml:space="preserve"><value>e316</value></data>
+  <data name="DuplicateQualityWeightError" xml:space="preserve"><value>e858</value></data>
+  <data name="ResultViewWrongFallbackReferenceError" xml:space="preserve"><value>e805</value></data>
+  <data name="WrongRankmodelTemplateNameError" xml:space="preserve"><value>e855</value></data>
+  <data name="MPOfWrongTypeForFullTextIndexError" xml:space="preserve"><value>e843</value></data>
+  <data name="WCFCommunicationError" xml:space="preserve"><value>e107</value></data>
+  <data name="NumericRefinerMPIncompatibleNumericTypeError" xml:space="preserve"><value>e816</value></data>
+  <data name="RefinerConfigurationNotEnabledError" xml:space="preserve"><value>e516</value></data>
+  <data name="PersistenceError" xml:space="preserve"><value>e103</value></data>
+  <data name="ResourceInvalidPathError" xml:space="preserve"><value>e707</value></data>
+  <data name="CannotRetrievePipelinesError" xml:space="preserve"><value>e209</value></data>
+  <data name="InvalidManagedPropertySortableTypeError" xml:space="preserve"><value>e536</value></data>
+  <data name="CannotDeleteCrawledPropertyError" xml:space="preserve"><value>e514</value></data>
+  <data name="AuthorityWeightMPRefWrongTypeError" xml:space="preserve"><value>e863</value></data>
+  <data name="NoMPWithImportanceLevelInFullTextIndexError" xml:space="preserve"><value>e827</value></data>
+  <data name="RefinerContainsTooManyMPNotModifierError" xml:space="preserve"><value>e809</value></data>
+  <data name="NonExistingRankmodelTemplateFileError" xml:space="preserve"><value>e856</value></data>
+  <data name="CollectionAlreadyExistsError" xml:space="preserve"><value>e204</value></data>
+  <data name="ResourceDownloadError" xml:space="preserve"><value>e702</value></data>
+  <data name="NoWebClusterExistsError" xml:space="preserve"><value>e211</value></data>
+  <data name="NumericRefinerInvalidConversionSpecifierError" xml:space="preserve"><value>e817</value></data>
+  <data name="KeywordAddToFilteredCollectionError" xml:space="preserve"><value>e313</value></data>
+  <data name="CreateManagedPropertyBoostComponentError" xml:space="preserve"><value>e529</value></data>
+  <data name="InvalidMPImportanceLevelLocalFieldMappingError" xml:space="preserve"><value>e848</value></data>
+  <data name="MissingDrillLevelForFullTextIndexError" xml:space="preserve"><value>e831</value></data>
+  <data name="ResourceConnectionError" xml:space="preserve"><value>e711</value></data>
+  <data name="InvalidMaxResultSizeError" xml:space="preserve"><value>e838</value></data>
+  <data name="MultipleMPRefInFullTextIndexError" xml:space="preserve"><value>e824</value></data>
+  <data name="ResourceListError" xml:space="preserve"><value>e705</value></data>
+  <data name="MissingCrawledPropertyParameterError" xml:space="preserve"><value>e538</value></data>
+  <data name="ConfigServerNotFoundError" xml:space="preserve"><value>e102</value></data>
+  <data name="InvalidFullTextIndexNameForMPMappingError" xml:space="preserve"><value>e844</value></data>
+  <data name="MultipleDefaultRankProfileError" xml:space="preserve"><value>e849</value></data>
+  <data name="UnableToAddPropsetCategoryMappingError" xml:space="preserve"><value>e515</value></data>
+  <data name="CategoryAlreadyExistsError" xml:space="preserve"><value>e502</value></data>
+  <data name="SchemaLukeWarmUpdateRequired" xml:space="preserve"><value>e545</value></data>
+  <data name="InvalidDecimalPrecisionError" xml:space="preserve"><value>e839</value></data>
+  <data name="ResourceInvalidFolderPathError" xml:space="preserve"><value>e712</value></data>
+  <data name="InvalidAuthorityWeightComponentError" xml:space="preserve"><value>e861</value></data>
+  <data name="ManagedProperyIsNotDeletableError" xml:space="preserve"><value>e505</value></data>
+  <data name="InvalidComponentQualityWeightError" xml:space="preserve"><value>e860</value></data>
+  <data name="UnKnownError" xml:space="preserve"><value>e999</value></data>
+  <data name="FullTextIndexRefToAuthorityMPError" xml:space="preserve"><value>e884</value></data>
+  <data name="ManagedPropertyAlreadyExistsError" xml:space="preserve"><value>e504</value></data>
+  <data name="InvalidMaxIndexSizeError" xml:space="preserve"><value>e837</value></data>
+  <data name="ManagedPropertyLemmatizedAndSubstringIncompatibleError" xml:space="preserve"><value>e549</value></data>
+  <data name="FullTextIndexIsDefaultError" xml:space="preserve"><value>e519</value></data>
+  <data name="KeywordInvalidOperationError" xml:space="preserve"><value>e302</value></data>
+  </root>

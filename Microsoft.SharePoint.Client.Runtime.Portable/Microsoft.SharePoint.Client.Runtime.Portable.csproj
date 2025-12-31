@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{B564DAAC-A527-4796-8D17-E66856C21644}</ProjectGuid>
+    <ProjectTypeGuids>{786C830F-07A1-408B-BD7F-6EE04809D6DB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Library</OutputType>
+    <LangVersion>14.0</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Microsoft.SharePoint.Client.Runtime.Portable</AssemblyName>
+    <TargetFrameworkIdentifier>.NETPortable</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Profile78</TargetFrameworkProfile>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Runtime" />
+    <Reference Include="System.Net.Primitives">
+      <HintPath>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO" />
+    <Reference Include="System.Linq.Expressions" />
+    <Reference Include="System.Threading.Tasks" />
+    <Reference Include="System.Reflection" />
+    <Reference Include="System.Net.Requests">
+      <HintPath>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Net.Requests.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XDocument" />
+    <Reference Include="System.Collections" />
+    <Reference Include="System.Xml.ReaderWriter" />
+    <Reference Include="System.Resources.ResourceManager" />
+    <Reference Include="System.Text.Encoding.Extensions" />
+    <Reference Include="System.Text.Encoding" />
+    <Reference Include="System.Linq" />
+    <Reference Include="System.Threading" />
+    <Reference Include="System.Globalization" />
+    <Reference Include="System.Diagnostics.Debug" />
+    <Reference Include="System.Runtime.Extensions" />
+    <Reference Include="System.Linq.Queryable" />
+    <Reference Include="System.Reflection.Extensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Microsoft\SharePoint\Client\AttachmentStreamFromServer.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\AuthenticationResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ChunkStreamBuilder.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ChunkStringBuilder.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ChunkStringWriter.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientAction.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionExecutionScopeEnd.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionExecutionScopeStart.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionInstantiateObjectPath.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionInstantiateObjectPathResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionInvokeMethod.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionInvokeStaticMethod.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionSetProperty.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientActionSetStaticProperty.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientArrayResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientAuthenticationMode.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientConstants.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientDictionaryResultHandler.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientErrorCodes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientListResultHandler.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObject.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObjectCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObjectCollectionPrototype.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObjectData.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObjectList.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObjectPrototype.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientObjectQueryableExtension.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientQueryable.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientQueryableResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientQueryInternal.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientQueryProperty.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientQueryProvider.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientRequest.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientRequestEventArgs.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientRequestEventHandler.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientRequestException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientRequestStatus.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientResult.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientRuntimeContext.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientSchemaVersions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientTraceCategory.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientTraceLevel.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientTypeAssemblyAttribute.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientULS.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientUtility.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientValueObject.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ClientValueObjectCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\CollectionNotInitializedException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ConditionalExecutionScope.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ConditionalExpressionToXmlConverter.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ConditionalScope.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ConditionalScopeBase.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\DataConvert.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\DataRetrieval.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\EnumerableClientObjectCollection.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExceptionHandlingExecutionScope.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExceptionHandlingScope.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExecutionScope.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExecutionScopeDisposingCallback.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExpressionEvaluator.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExpressionUtility.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ExpressionVisitor.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\IdcrlException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\IdcrlAuth.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\IdcrlConstants.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\IdcrlEnvironment.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\IdcrlErrorCodes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\IdcrlMessageConstants.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\IdcrlUtility.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Idcrl\STSSoapFaultCodes.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\IFromJson.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\InvalidQueryExpressionException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\IScriptTypeFactory.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\JsonReader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\JsonReaderOptions.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\JsonTokenType.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\BufferedReadStream.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\BufferedWrite.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\ContentIDHeader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\ContentLengthHeader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\ContentTransferEncoding.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\ContentTransferEncodingHeader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\ContentTypeHeader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\DelimittedStreamReader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\DiagnosticUtility.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MailBnfHelper.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MergedStream.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeGlobals.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeHeader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeHeaderReader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeHeaders.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeMergedStream.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeMessageReader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimePart.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeReader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeUtility.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeVersionHeader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeWriter.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MimeWriterState.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\MtomGlobals.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Mime\SR.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectIdentityQuery.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPath.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPathConstructor.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPathIdentity.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPathMethod.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPathProperty.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPathStaticMethod.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ObjectPathStaticProperty.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\OfficeVersion.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\PlatformService.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\PropertyOrFieldNotInitializedException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\PseudoRemoteAttribute.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ReadonlyWrapStream.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\RemoteAttribute.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ReplaceQueryableCollectionWithEnumerableCollectionExpressionVisitor.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\Resources.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ResourceStrings.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ScriptTypeAttribute.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ScriptTypeMap.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\SerializationContext.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ServerException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ServerObjectNullReferenceException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\ServerUnauthorizedAccessException.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\SharePointOnlineCredentials.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\SimpleDataTable.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\StreamInfo.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\TextPeekReader.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\WebRequestErrorEventArgs.cs" />
+    <Compile Include="Microsoft\SharePoint\Client\WebRequestEventArgs.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Microsoft.SharePoint.Client.Runtime.Portable.resx" LogicalName="Microsoft.SharePoint.Client.Runtime.Portable.resources" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\Portable\$(TargetFrameworkVersion)\Microsoft.Portable.CSharp.targets" />
+</Project>

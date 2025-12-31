@@ -1,0 +1,30 @@
+using System;
+using System.Globalization;
+using Microsoft.Office.Server.Search.Administration;
+using Microsoft.SharePoint.Upgrade;
+
+namespace Microsoft.Office.Server.Search.Upgrade;
+
+[TargetSchemaVersion("16.0.78.0")]
+internal class AddContentDatabaseIdPropertyForDlp : Microsoft.Office.Server.Search.Upgrade.SearchAdminDatabaseAction
+{
+	private Guid sharePointPropertiesCategory = new Guid("00130329-0000-0130-C000-000000131346");
+
+	private string[] dlpMappedProperty = new string[2] { "ContentDatabaseId", "ows_ContentDatabaseId" };
+
+	public override string Description => "Add managed properties ContentDatabaseId for Dlp.";
+
+	public override void Upgrade()
+	{
+		base.Log.DebugTag(8943458u, string.Format(CultureInfo.InvariantCulture, "Create managed properties for Dlp in the topology database '{0}'.", new object[1] { base.DatabaseSequence.SearchDatabase.FullName }));
+		using Microsoft.Office.Server.Search.Administration.OOTBSchemaDefinitionOSS oOTBSchemaDefinitionOSS = new Microsoft.Office.Server.Search.Administration.OOTBSchemaDefinitionOSS(SqlSession);
+		base.Log.DebugTag(8943459u, string.Format(CultureInfo.InvariantCulture, "Adding Dlp Property '{0}' and mapping from '{1}'.", new object[2]
+		{
+			dlpMappedProperty[0],
+			dlpMappedProperty[1]
+		}));
+		oOTBSchemaDefinitionOSS.UpgradeManagedProperty(dlpMappedProperty[0]);
+		oOTBSchemaDefinitionOSS.InsertCrawledProperty(sharePointPropertiesCategory, dlpMappedProperty[1]);
+		oOTBSchemaDefinitionOSS.UpgradeMappingsForManagedProperty(dlpMappedProperty[0]);
+	}
+}

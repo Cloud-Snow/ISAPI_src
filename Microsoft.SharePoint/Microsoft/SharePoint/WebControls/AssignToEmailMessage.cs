@@ -1,0 +1,40 @@
+using System.Security.Permissions;
+using System.Web;
+using System.Web.UI;
+using Microsoft.SharePoint.Security;
+using Microsoft.SharePoint.Utilities;
+
+namespace Microsoft.SharePoint.WebControls;
+
+[AspNetHostingPermission(SecurityAction.InheritanceDemand, Level = AspNetHostingPermissionLevel.Minimal)]
+[AspNetHostingPermission(SecurityAction.LinkDemand, Level = AspNetHostingPermissionLevel.Minimal)]
+[SharePointPermission(SecurityAction.InheritanceDemand, ObjectModel = true)]
+[SharePointPermission(SecurityAction.LinkDemand, ObjectModel = true)]
+public class AssignToEmailMessage : FormComponent
+{
+	public override bool Visible
+	{
+		[SharePointPermission(SecurityAction.Demand, ObjectModel = true)]
+		get
+		{
+			if (base.ItemContext.InSavePostBack)
+			{
+				return false;
+			}
+			return base.List.EnableAssignToEmail;
+		}
+	}
+
+	public override bool ComponentRequiresPostback => false;
+
+	/// <param name="output"></param>
+	[SharePointPermission(SecurityAction.Demand, ObjectModel = true)]
+	protected override void Render(HtmlTextWriter output)
+	{
+		output.Write(SPHttpUtility.HtmlEncode(SPResource.GetString("AssignToEmailMessage")));
+	}
+
+	public AssignToEmailMessage()
+	{
+	}
+}

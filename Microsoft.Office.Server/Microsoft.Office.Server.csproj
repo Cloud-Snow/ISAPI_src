@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Server</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Data" />
+    <Reference Include="Microsoft.SharePoint.PowerShell" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Management.Automation" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.ApplicationServer.Caching.Client" />
+    <Reference Include="Microsoft.ApplicationServer.Caching.Core" />
+    <Reference Include="Microsoft.Office.Server.Search.Applications" />
+    <Reference Include="Microsoft.IdentityModel" />
+    <Reference Include="Microsoft.SharePoint.Client.ServerRuntime" />
+    <Reference Include="Microsoft.Office.Server.UserProfiles" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="Microsoft.Office.Server.Diagnostics" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="Microsoft.NaturalLanguage.KeywordExtraction" />
+    <Reference Include="Microsoft.NaturalLanguage.Core" />
+  </ItemGroup>
+</Project>

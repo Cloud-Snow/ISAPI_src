@@ -1,0 +1,36 @@
+using System.Runtime.Serialization;
+
+namespace Microsoft.Office.Audit.Schema.SLAPI;
+
+[DataContract]
+public class AuditRecord : BaseAuditRecord
+{
+	[DataMember(EmitDefaultValue = false, Name = "<ObjectId>")]
+	public string ObjectId { get; set; }
+
+	[DataMember(EmitDefaultValue = false, IsRequired = true, Name = "<UserId>")]
+	public string UserId { get; set; }
+
+	[DataMember(EmitDefaultValue = false, Name = "<ClientIP>")]
+	public string ClientIP { get; set; }
+
+	public override void Initialize()
+	{
+		base.Initialize();
+	}
+
+	public override void Validate()
+	{
+		base.Validate();
+		if (string.IsNullOrEmpty(UserId))
+		{
+			throw new ExpectedValueException("AuditRecord", "UserId");
+		}
+	}
+
+	[OnDeserializing]
+	private void OnDeserializing(StreamingContext context)
+	{
+		Initialize();
+	}
+}

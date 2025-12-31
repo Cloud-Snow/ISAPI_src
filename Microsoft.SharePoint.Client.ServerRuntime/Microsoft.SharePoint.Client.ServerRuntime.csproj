@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.SharePoint.Client.ServerRuntime</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Microsoft.SharePoint.Client.xsd" />
+    <None Remove="Microsoft.SharePoint.Client.15.xsd" />
+    <EmbeddedResource Include="Microsoft.SharePoint.Client.xsd" LogicalName="Microsoft.SharePoint.Client.xsd" />
+    <EmbeddedResource Include="Microsoft.SharePoint.Client.15.xsd" LogicalName="Microsoft.SharePoint.Client.15.xsd" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="System.Data.Services" />
+    <Reference Include="System.ServiceModel.Activation" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.Data.Edm" />
+    <Reference Include="Microsoft.Data.OData" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.Web.Administration" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Services" />
+  </ItemGroup>
+</Project>

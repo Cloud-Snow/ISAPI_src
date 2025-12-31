@@ -1,0 +1,158 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Server.Search</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="SearchGathererDB.sql" />
+    <None Remove="SearchLinksDB.sql" />
+    <None Remove="SearchAdminDB.sql" />
+    <None Remove="SearchSettingsDB.sql" />
+    <None Remove="AnalyticsReportingDB.sql" />
+    <None Remove="InternalRankingModel.xsd" />
+    <None Remove="SearchTopology.xsd" />
+    <None Remove="EmailDigestTemplate.xslt" />
+    <None Remove="ViralNotificationXsltTypeA.xslt" />
+    <None Remove="docx.png" />
+    <None Remove="xlsx.png" />
+    <None Remove="pptx.png" />
+    <None Remove="pdf.png" />
+    <None Remove="Delve_1.4xTiny.png" />
+    <None Remove="PraiseEmailNotification.xslt" />
+    <EmbeddedResource Include="SearchGathererDB.sql" LogicalName="SearchGathererDB.sql" />
+    <EmbeddedResource Include="SearchLinksDB.sql" LogicalName="SearchLinksDB.sql" />
+    <EmbeddedResource Include="SearchAdminDB.sql" LogicalName="SearchAdminDB.sql" />
+    <EmbeddedResource Include="SearchSettingsDB.sql" LogicalName="SearchSettingsDB.sql" />
+    <EmbeddedResource Include="AnalyticsReportingDB.sql" LogicalName="AnalyticsReportingDB.sql" />
+    <EmbeddedResource Include="InternalRankingModel.xsd" LogicalName="InternalRankingModel.xsd" />
+    <EmbeddedResource Include="SearchTopology.xsd" LogicalName="SearchTopology.xsd" />
+    <EmbeddedResource Include="EmailDigestTemplate.xslt" LogicalName="EmailDigestTemplate.xslt" />
+    <EmbeddedResource Include="ViralNotificationXsltTypeA.xslt" LogicalName="ViralNotificationXsltTypeA.xslt" />
+    <EmbeddedResource Include="docx.png" LogicalName="docx.png" />
+    <EmbeddedResource Include="xlsx.png" LogicalName="xlsx.png" />
+    <EmbeddedResource Include="pptx.png" LogicalName="pptx.png" />
+    <EmbeddedResource Include="pdf.png" LogicalName="pdf.png" />
+    <EmbeddedResource Include="Delve_1.4xTiny.png" LogicalName="Delve_1.4xTiny.png" />
+    <EmbeddedResource Include="PraiseEmailNotification.xslt" LogicalName="PraiseEmailNotification.xslt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.SharePoint.Taxonomy" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Data" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.Office.Server.UI" />
+    <Reference Include="Microsoft.Office.Server.Search.Native" />
+    <Reference Include="Microsoft.Office.Server.Search.ETW" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Activation" />
+    <Reference Include="Microsoft.Ceres.Common.Utils" />
+    <Reference Include="Microsoft.Ceres.SearchCore.Admin" />
+    <Reference Include="Microsoft.Ceres.CoreServices.Admin" />
+    <Reference Include="Microsoft.Ceres.SearchCore.Utils" />
+    <Reference Include="Microsoft.Ceres.SearchCore.TenantMapping" />
+    <Reference Include="Microsoft.Ceres.Common.WcfUtils" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.ContentPush" />
+    <Reference Include="Microsoft.Ceres.Evaluation.Processing" />
+    <Reference Include="Microsoft.Ceres.CoreServices.Services" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.Processing.Security" />
+    <Reference Include="Microsoft.Ceres.Evaluation.Operators" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.Operators.Security" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.Services" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="Microsoft.Office.Server.Chart" />
+    <Reference Include="Microsoft.Ceres.NlpBase.WordBreaker" />
+    <Reference Include="System.Web.Http" />
+    <Reference Include="Newtonsoft.Json" />
+    <Reference Include="Microsoft.BusinessData" />
+    <Reference Include="Microsoft.SharePoint.Portal" />
+    <Reference Include="Microsoft.SharePoint.Publishing" />
+    <Reference Include="Microsoft.SharePoint.Client.ServerRuntime" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Microsoft.SharePoint.Search" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.Office.Server.Search.Administration.MSSITLB" />
+    <Reference Include="Microsoft.Ceres.NlpBase.RichTypes" />
+    <Reference Include="Microsoft.Office.Server.UserProfiles" />
+    <Reference Include="Microsoft.SharePoint.Search.Extended.Administration" />
+    <Reference Include="Microsoft.SharePoint.Search.Extended.Query" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="Microsoft.SharePoint.Search.Extended.Administration.ResourceStorage" />
+    <Reference Include="Microsoft.Ceres.CoreServices.Tools.Management.Client" />
+    <Reference Include="Microsoft.Ceres.Evaluation.DataModel.Types" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.ComponentClient" />
+    <Reference Include="Microsoft.IdentityModel" />
+    <Reference Include="Microsoft.Office.Server.Directory" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.Parsing.Component" />
+    <Reference Include="Microsoft.Office.Server.Search.Applications" />
+    <Reference Include="Microsoft.Office.Server.Search.ClickPredict" />
+    <Reference Include="Microsoft.Ceres.CoreServices.Clustering" />
+    <Reference Include="Microsoft.Ceres.HostController.WcfTypes" />
+    <Reference Include="Microsoft.Ceres.HostController.WcfClient" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.Ceres.Diagnostics" />
+    <Reference Include="Microsoft.Ceres.AnalysisEngine.Shared" />
+    <Reference Include="Microsoft.Ceres.SearchAnalytics.Analytics" />
+    <Reference Include="Microsoft.Ceres.UsageAnalytics.Analysis" />
+    <Reference Include="Microsoft.SharePoint.Client.Search" />
+    <Reference Include="Microsoft.SharePoint.Client" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="Microsoft.Ceres.Evaluation.DataModel" />
+    <Reference Include="Microsoft.Office.Server.Search.ContentProcessingEnrichment" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.Util" />
+    <Reference Include="Microsoft.Ceres.External.ContentApi" />
+    <Reference Include="Microsoft.Office.Server.FilterControls" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.Ceres.SearchCore.Services" />
+    <Reference Include="System.Security" />
+    <Reference Include="Microsoft.Ceres.ContentEngine.NlpEvaluators" />
+    <Reference Include="Microsoft.Ceres.NlpBase.Phonetic" />
+    <Reference Include="Microsoft.Ceres.NlpBase.Dictionaries" />
+    <Reference Include="Microsoft.Ceres.NlpBase.DictionaryInterface" />
+    <Reference Include="Microsoft.SharePoint.PowerShell" />
+    <Reference Include="Microsoft.Exchange.WebServices" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+    <Reference Include="Microsoft.mshtml" />
+    <Reference Include="Microsoft.O365.ResourceDiscovery" />
+    <Reference Include="System.Web.Mobile" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="Microsoft.Ceres.InteractionEngine.Processing.BuiltIn" />
+    <Reference Include="Microsoft.Ceres.SearchCore.Query.MarsLookupComponent" />
+    <Reference Include="BihConsumerInterop" />
+    <Reference Include="Microsoft.SharePoint.Search.Extended.Administration.Common" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="Microsoft.Ceres.CoreServices.Tools.Management.SystemController" />
+    <Reference Include="Microsoft.Ceres.NlpBase.Diagnostics" />
+    <Reference Include="Microsoft.Ceres.Evaluation.Services" />
+    <Reference Include="Microsoft.Search.Server.comadmin" />
+    <Reference Include="Microsoft.Ceres.Flighting" />
+    <Reference Include="Microsoft.Ceres.CoreServices.Utils" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.SharePoint.Client.Runtime" />
+    <Reference Include="Microsoft.Office.Server.Search.Connector" />
+    <Reference Include="Microsoft.Ceres.Common.Concurrent" />
+    <Reference Include="System.Net.Http.Formatting" />
+    <Reference Include="Microsoft.Ceres.DocParsing.External.Client" />
+    <Reference Include="Microsoft.Office.SecureStoreService" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="Microsoft.Ceres.Evaluation.Operators.Parsing" />
+    <Reference Include="Microsoft.Ceres.NlpBase.LanguageAndEncodingDetection" />
+    <Reference Include="System.Data.Services.Client" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="Microsoft.O365.ResourceCatalog.PulsePackage" />
+  </ItemGroup>
+</Project>

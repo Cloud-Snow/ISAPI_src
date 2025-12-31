@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Word.Server</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.ServiceInfrastructure.Runtime" />
+    <Reference Include="Microsoft.Office.Server.UI" />
+    <Reference Include="Microsoft.SharePoint.PowerShell" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="Microsoft.Office.Web.Common" />
+    <Reference Include="Microsoft.Office.ConnectedServices.Identity" />
+    <Reference Include="Microsoft.Office.Web.Conversion.Framework" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Activation" />
+    <Reference Include="Microsoft.Office.ServiceInfrastructure.Definitions" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="Microsoft.Office.Web.Conversion.ViewerInterface" />
+    <Reference Include="System.Management.Automation" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="Microsoft.Office.Web.Conversion.Storage" />
+  </ItemGroup>
+</Project>

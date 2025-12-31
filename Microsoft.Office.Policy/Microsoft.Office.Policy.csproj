@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Policy</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="DlpPolicyTemplatesLite.xml" />
+    <EmbeddedResource Include="DlpPolicyTemplatesLite.xml" LogicalName="DlpPolicyTemplatesLite.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Server.Search.Applications" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.SharePoint.Client.ServerRuntime" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="Microsoft.SharePoint.Publishing" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="Microsoft.Office.DocumentManagement" />
+    <Reference Include="Microsoft.Office.CompliancePolicy.Platform" />
+    <Reference Include="Microsoft.Office.Server.Search" />
+    <Reference Include="System.Core" />
+    <Reference Include="Microsoft.Office.Server.OpenXml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Microsoft.SharePoint.Taxonomy" />
+    <Reference Include="Microsoft.Office.MhtExport" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="Microsoft.IdentityModel" />
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.Web.CommandUI" />
+    <Reference Include="Microsoft.Office.Server.Directory" />
+    <Reference Include="System.DirectoryServices" />
+  </ItemGroup>
+</Project>

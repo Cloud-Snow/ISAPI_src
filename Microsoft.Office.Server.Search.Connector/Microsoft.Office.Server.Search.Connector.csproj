@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Server.Search.Connector</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Server.Search" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="Microsoft.BusinessData" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="System.Web" />
+  </ItemGroup>
+</Project>

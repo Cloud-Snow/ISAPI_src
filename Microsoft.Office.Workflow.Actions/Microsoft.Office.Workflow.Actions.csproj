@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Office.Workflow.Actions</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Workflow.ComponentModel" />
+    <Reference Include="Microsoft.SharePoint" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.SharePoint.WorkflowActions" />
+    <Reference Include="System.Workflow.Activities" />
+    <Reference Include="Microsoft.Office.Workflow.Tasks" />
+    <Reference Include="System.Workflow.Runtime" />
+    <Reference Include="Microsoft.Office.Server.UserProfiles" />
+    <Reference Include="Microsoft.Office.Server" />
+    <Reference Include="Microsoft.SharePoint.Security" />
+    <Reference Include="Microsoft.Office.DocumentManagement" />
+    <Reference Include="Microsoft.Office.Policy" />
+    <Reference Include="Microsoft.Web.Design.Server" />
+    <Reference Include="Microsoft.SharePoint.Flighting" />
+  </ItemGroup>
+</Project>

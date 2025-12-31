@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="e213" xml:space="preserve"><value>The collection name '{0}' is invalid.</value></data>
+  <data name="e212" xml:space="preserve"><value>Could not  retrieve '{0}' from indexing engine.</value></data>
+  <data name="e211" xml:space="preserve"><value>No clusters in installation.</value></data>
+  <data name="e210" xml:space="preserve"><value>Could not  update collection '{0}'.</value></data>
+  <data name="e216" xml:space="preserve"><value>The collection '{0}' does not exist.</value></data>
+  <data name="e214" xml:space="preserve"><value>Invalid pipeline name  '{0}'.</value></data>
+  <data name="e202" xml:space="preserve"><value>No pipelines in installation.</value></data>
+  <data name="e203" xml:space="preserve"><value>Invalid pipeline name '{0}'. Can not add collection.</value></data>
+  <data name="e201" xml:space="preserve"><value>Invalid collection name '{0}'.</value></data>
+  <data name="e206" xml:space="preserve"><value>Could not  resume feeding, retried '{0}' times.</value></data>
+  <data name="e207" xml:space="preserve"><value>Could not create collection: '{0}'.</value></data>
+  <data name="e204" xml:space="preserve"><value>Collection  '{0}' already exists.</value></data>
+  <data name="e205" xml:space="preserve"><value>Collection name '{0}' is too long. Max size is {1} characters.</value></data>
+  <data name="e208" xml:space="preserve"><value>Could not retrieve all collections.</value></data>
+  <data name="e209" xml:space="preserve"><value>Could not  retrieve pipelines.</value></data>
+  <data name="e101" xml:space="preserve"><value>Unsupported sort field '{0}'.</value></data>
+  <data name="e103" xml:space="preserve"><value>An error occurred while connecting to or communicating with the database.</value></data>
+  <data name="e102" xml:space="preserve"><value>Configserver not found.</value></data>
+  <data name="e105" xml:space="preserve"><value>Could not create client proxy for backend component '{0}'.</value></data>
+  <data name="e104" xml:space="preserve"><value>Could not resolve '{0}' as environment variable or AppSettings value.</value></data>
+  <data name="e107" xml:space="preserve"><value>Failed to communicate with the WCF service.</value></data>
+  <data name="e106" xml:space="preserve"><value>Could not call backend component '{0}'.</value></data>
+  <data name="e109" xml:space="preserve"><value>Error occurred during deployment. Please check the AdminService logs.</value></data>
+  <data name="e108" xml:space="preserve"><value>Could not retrieve database meta data from the 'admin.meta' table.</value></data>
+  <data name="e404" xml:space="preserve"><value>An entry with key '{0}' does not exist.</value></data>
+  <data name="e405" xml:space="preserve"><value>An entry with key '{0}' already exists.</value></data>
+  <data name="e406" xml:space="preserve"><value>Invalid persisted dictionary name. Valid characters are '{0}'.</value></data>
+  <data name="e401" xml:space="preserve"><value>The persisted dictionary  '{0}' does not exist.</value></data>
+  <data name="e402" xml:space="preserve"><value>The persisted dictionary  '{0}' already exists.</value></data>
+  <data name="e312" xml:space="preserve"><value>A search setting with name '{0}' already exists in search setting group '{1}'.</value></data>
+  <data name="e313" xml:space="preserve"><value>Cannot add search setting '{0}' to filtered collection because it does not match filter {1}.</value></data>
+  <data name="e310" xml:space="preserve"><value>The search setting group '{0}' already exists.</value></data>
+  <data name="e311" xml:space="preserve"><value>A NOT-expression node can only have one child.</value></data>
+  <data name="e316" xml:space="preserve"><value>The keyword '{0}' already exists as a synonym for keyword '{1}'.</value></data>
+  <data name="e317" xml:space="preserve"><value>The search setting '{0}' does not exists.</value></data>
+  <data name="e314" xml:space="preserve"><value>The synonym '{0}' already exists.</value></data>
+  <data name="e315" xml:space="preserve"><value>The context expression root is not set.</value></data>
+  <data name="e318" xml:space="preserve"><value>The term '{0}' is reserved and cannot be used as a keyword.</value></data>
+  <data name="e319" xml:space="preserve"><value>The promoted item '{0}' already exists for promotion '{1}'.</value></data>
+  <data name="e303" xml:space="preserve"><value>The keyword {0} already exists as a synonym for keyword '{1}'.</value></data>
+  <data name="e302" xml:space="preserve"><value>The operation '{0}'  is not supported.</value></data>
+  <data name="e306" xml:space="preserve"><value>A record with id '{0}' was not found in table '{1}'.</value></data>
+  <data name="e304" xml:space="preserve"><value>The keyword '{0}' already exists in search setting group '{1}'.</value></data>
+  <data name="e309" xml:space="preserve"><value>The search setting group '{0}' does not exist.</value></data>
+  <data name="e308" xml:space="preserve"><value>The synonym {0} already exists as a keyword.</value></data>
+  <data name="e600" xml:space="preserve"><value>Could not find the file named '{0}'.</value></data>
+  <data name="e601" xml:space="preserve"><value>Could not read the contents of the file named '{0}'.</value></data>
+  <data name="e550" xml:space="preserve"><value>Managed property boost component already exists.</value></data>
+  <data name="e551" xml:space="preserve"><value>Stemming value cannot be set for this type of managed property.</value></data>
+  <data name="e552" xml:space="preserve"><value>Error when communicating with the config server '{0}'.</value></data>
+  <data name="e553" xml:space="preserve"><value>ResultFallback cannot be updated because SummaryType of this managed property is not set to Dynamic.</value></data>
+  <data name="e541" xml:space="preserve"><value>The operation could not be completed successfully. Please check the log files AdminService_&lt;hostname&gt;.log and bliss_&lt;hostname&gt;.log files for more details.</value></data>
+  <data name="e540" xml:space="preserve"><value>Date-time resolution type for  '{0}' does not exist.</value></data>
+  <data name="e543" xml:space="preserve"><value>This schema operation requires that the content of the index is deleted. Please set AllowIndexPurgeOnSchemaUpdate in web.config to true and redo this operation to deploy this change.</value></data>
+  <data name="e542" xml:space="preserve"><value>CrawledPropertyMapping is disallowed for this Managed Property.</value></data>
+  <data name="e545" xml:space="preserve"><value>This schema operation requires that the content of the index is deleted. Please set AllowIndexPurgeOnSchemaUpdate in web.config to true and redo this operation to deploy this change. You can refeed from the fixml.</value></data>
+  <data name="e544" xml:space="preserve"><value>Managed property summary type for value '{0}' does not exist.</value></data>
+  <data name="e547" xml:space="preserve"><value>Could not delete category mapping to property set '{0}'.</value></data>
+  <data name="e546" xml:space="preserve"><value>Only ManagedProperties of type "text" are allowed to be mapped - '{0}'.</value></data>
+  <data name="e549" xml:space="preserve"><value>A ManagedProperty with the StemmingEnabled setting enabled can not have the SubstringEnabled setting enabled.</value></data>
+  <data name="e548" xml:space="preserve"><value>Every ManagedProperty mapped to the same FullTextIndex must have the same SubstringEnabled setting.</value></data>
+  <data name="e514" xml:space="preserve"><value>Could not  delete crawled property '{0}'.</value></data>
+  <data name="e515" xml:space="preserve"><value>Could not  add category mapping for crawled property with property set '{0}'.</value></data>
+  <data name="e516" xml:space="preserve"><value>The refiner configuration enabled property is set to false.</value></data>
+  <data name="e517" xml:space="preserve"><value>Crawled property does not exists.</value></data>
+  <data name="e510" xml:space="preserve"><value>Crawled property already exists.</value></data>
+  <data name="e511" xml:space="preserve"><value>Could not  delete property set mappings to category. Message '{0}'.</value></data>
+  <data name="e512" xml:space="preserve"><value>Could not set property set category mappings.</value></data>
+  <data name="e513" xml:space="preserve"><value>Could not  retrieve crawled property '{0}'.</value></data>
+  <data name="e518" xml:space="preserve"><value>Category '{0}' does not exists.</value></data>
+  <data name="e519" xml:space="preserve"><value>Can not delete full text index '{0}'  because it is the default.</value></data>
+  <data name="e536" xml:space="preserve"><value>Managed property sortable type for value '{0}' does not exist.</value></data>
+  <data name="e537" xml:space="preserve"><value>A crawled property mapping between this managed property and a crawled property already exists.</value></data>
+  <data name="e534" xml:space="preserve"><value>Managed type for value '{0}' does not exist. </value></data>
+  <data name="e535" xml:space="preserve"><value>The property set '{0}' is not mapped to a category.</value></data>
+  <data name="e532" xml:space="preserve"><value>Full text index mapping delete error.</value></data>
+  <data name="e533" xml:space="preserve"><value>The managed property used as freshness managed property reference is not a valid datatype.</value></data>
+  <data name="e530" xml:space="preserve"><value>The rank profile '{0}' does not exist.</value></data>
+  <data name="e531" xml:space="preserve"><value>Can not delete rank profile '{0}'  because it is the default.</value></data>
+  <data name="e538" xml:space="preserve"><value>When getting a crawled property by name, property set and variant type must also be set.</value></data>
+  <data name="e539" xml:space="preserve"><value>Invalid parameter set.</value></data>
+  <data name="e505" xml:space="preserve"><value>Could not delete managed property  '{0}'.</value></data>
+  <data name="e504" xml:space="preserve"><value>The  managed property  '{0}' already exists.</value></data>
+  <data name="e507" xml:space="preserve"><value>The  full text index '{0}' already exists.</value></data>
+  <data name="e506" xml:space="preserve"><value>Refiner configuration does not exists.</value></data>
+  <data name="e501" xml:space="preserve"><value>The managed property '{0}' does not exist.</value></data>
+  <data name="e503" xml:space="preserve"><value>The property set '{0}' is already mapped to a crawled property category</value></data>
+  <data name="e502" xml:space="preserve"><value>The category '{0}' already exists.</value></data>
+  <data name="e509" xml:space="preserve"><value>Could not delete full text index  '{0}'.</value></data>
+  <data name="e508" xml:space="preserve"><value>The full text index  '{0}' does not exist.</value></data>
+  <data name="e527" xml:space="preserve"><value>Could not create quality component.</value></data>
+  <data name="e526" xml:space="preserve"><value>Rank profile '{0}' already exists.</value></data>
+  <data name="e525" xml:space="preserve"><value>Could not delete quality component.</value></data>
+  <data name="e524" xml:space="preserve"><value>Quality component does not exists.</value></data>
+  <data name="e523" xml:space="preserve"><value>Could not delete managed property boost component.</value></data>
+  <data name="e522" xml:space="preserve"><value>Managed property boost component does not exists.</value></data>
+  <data name="e521" xml:space="preserve"><value>Could not delete full text index rank component.</value></data>
+  <data name="e520" xml:space="preserve"><value>Full text index rank component does not exists.</value></data>
+  <data name="e529" xml:space="preserve"><value>Could not  create manged property boost component.</value></data>
+  <data name="e528" xml:space="preserve"><value>Could not create full text index rank component.</value></data>
+  <data name="e890" xml:space="preserve"><value>Refiner '{0}' has Managed Property reference '{1}' that is not queryable.</value></data>
+  <data name="e880" xml:space="preserve"><value>Invalid weight '{0}' for the proximity component for the full text index '{1}' of rank profile '{2}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e881" xml:space="preserve"><value>Invalid weight '{0}' for the context component for the full text index '{1}' of rank profile '{2}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e882" xml:space="preserve"><value>Invalid value '{0}' for managed property weight component (field-ref equals '{1}') of the full text index rank '{2}' of rank profile '{3}'. Value attribute must be a 'non-negative integer.</value></data>
+  <data name="e883" xml:space="preserve"><value>A reference to the managed property '{0}' occurs in more than one field-weight for full text index '{1}' in rank profile '{2}'. This is not allowed.</value></data>
+  <data name="e884" xml:space="preserve"><value>A managed property weight for the full text index '{0}' in rank profile '{1}' is referring to the authority managed property. This is not allowed.</value></data>
+  <data name="e885" xml:space="preserve"><value>A field weight for the full text index '{0}' in rank-profile '{1}' is referring to the managed property used for query-authority. This is not allowed.</value></data>
+  <data name="e886" xml:space="preserve"><value>Rank field-weight reference '{0}' for the full text index '{1}' of the rank profile '{2}' is not mapped to the full text index '{3}'.</value></data>
+  <data name="e887" xml:space="preserve"><value>Rank field-weight '{0}' for the full text index '{1}' in rank-profile '{2}' has an invalid value '{3}'. Boost value must be a non-negative integer.</value></data>
+  <data name="e888" xml:space="preserve"><value>Full text index '{0}' contains '{1}' importance levels of managed properties (excluding any field used for authority/queryauthority boosting), but rank profile '{2}' assigns context boosts to '{3}' levels only.</value></data>
+  <data name="e889" xml:space="preserve"><value>Refiner '{0}' has modifier Managed Property reference '{1}' that is not queryable. </value></data>
+  <data name="e819" xml:space="preserve"><value>Only one full text index can be declared default.</value></data>
+  <data name="e818" xml:space="preserve"><value>Full text index name '{0}' collides with other managed property, scope-field or full text index.</value></data>
+  <data name="e811" xml:space="preserve"><value>Refiner modifier managed property reference '{0}' does not exist.</value></data>
+  <data name="e810" xml:space="preserve"><value>Refiner managed property reference '{0}' does not exist.</value></data>
+  <data name="e813" xml:space="preserve"><value>Invalid divisor for numeric refiner '{0}' - must be positive float.</value></data>
+  <data name="e812" xml:space="preserve"><value>Invalid resolution for numeric refiner '{0}' - must be positive float.</value></data>
+  <data name="e815" xml:space="preserve"><value>Numeric refiner managed property reference '{0}' does not exist.</value></data>
+  <data name="e814" xml:space="preserve"><value>Invalid intervals for numeric refiner '{0}' - must be positive integer.</value></data>
+  <data name="e817" xml:space="preserve"><value>Numeric refiner '{0}' with managed property reference '{1}' of type '{2}' has invalid conversion specifier '{3} 'in range-label.</value></data>
+  <data name="e816" xml:space="preserve"><value>Numeric refiner managed property reference '{0}' has incompatible numeric type '{1}'</value></data>
+  <data name="e808" xml:space="preserve"><value>Refiner '{0}' must contain exactly one managed property reference with type != modifier.</value></data>
+  <data name="e809" xml:space="preserve"><value>Refiner '{0}' contains more than one managed property reference of type modifier.</value></data>
+  <data name="e801" xml:space="preserve"><value>Invalid result-view name '{0}' - only lowercased alphanumeric characters are allowed</value></data>
+  <data name="e802" xml:space="preserve"><value>'{0}' is a reserved result-view name</value></data>
+  <data name="e803" xml:space="preserve"><value>Invalid managed property reference '{0}' in result-view name '{1}'. Managed property must exist.</value></data>
+  <data name="e804" xml:space="preserve"><value>Multiple occurrences of managed property reference '{0}' in result-view name '{1}'</value></data>
+  <data name="e805" xml:space="preserve"><value>result-view '{0}' has a managed property reference '{1}' which contains a fallback reference to field '{2}'. This fallback managed property must also be included in the result-view.</value></data>
+  <data name="e806" xml:space="preserve"><value>Invalid refiner name '{0}'. Names must be lowercase alphanumeric.</value></data>
+  <data name="e807" xml:space="preserve"><value>Duplicate refiner name '{0}'</value></data>
+  <data name="e839" xml:space="preserve"><value>Invalid decimal-precision '{0}' for decimal managed property '{0}'. Valid value range is -28 to 28.</value></data>
+  <data name="e838" xml:space="preserve"><value>Invalid maxResultSize for managed property '{0}' - valid value range: 0-2097151 (KB).</value></data>
+  <data name="e833" xml:space="preserve"><value>Invalid managed property name '{0}' - reserved name.</value></data>
+  <data name="e832" xml:space="preserve"><value>Invalid substring value for full text index '{0}' - must be a positive integer.</value></data>
+  <data name="e831" xml:space="preserve"><value>No managed property (local-field) with drill level='{0}' for full text index '{0}'. All integers from 1-x must be represented as a drill-level, with 8 being the maximum value for x.</value></data>
+  <data name="e830" xml:space="preserve"><value>Invalid drill-level '{0}' for managed property (local-field) '{1}' in full text index '{2}' - must be integer in the range 1-8.</value></data>
+  <data name="e837" xml:space="preserve"><value>Invalid maxIndexSize for managed property '{0}' - valid value range: 0-2097151 (KB).</value></data>
+  <data name="e836" xml:space="preserve"><value>Internal property naming conflict. Managed property name '{0}' starting with '{1}' cannot be used when '{2}' is used for another field.</value></data>
+  <data name="e835" xml:space="preserve"><value>Duplicate managed property name '{0}' in field-list.</value></data>
+  <data name="e834" xml:space="preserve"><value>Invalid managed property name '{0}' - only lowercased alphanumeric characters are allowed.</value></data>
+  <data name="e828" xml:space="preserve"><value>Managed property (local-field) name '{0}' occurs more than once in full text index '{0}'.</value></data>
+  <data name="e829" xml:space="preserve"><value>Invalid importance-level '{0}' for managed property reference (local-field) '{1}' in full text index '{2}' - must be integer in the range 1-8.</value></data>
+  <data name="e822" xml:space="preserve"><value>Invalid managed property reference '{0}' in full text index '{1}'. Managed property must exist.</value></data>
+  <data name="e823" xml:space="preserve"><value>Invalid managed property reference '{0}' in full text index '{1}'. Managed property must be of type text.</value></data>
+  <data name="e820" xml:space="preserve"><value>Invalid full text index name '{0}' - only lowercased alphanumeric characters are allowed.</value></data>
+  <data name="e821" xml:space="preserve"><value>Maximum number of managed property references in full text index '{0}' is 8. Found '{1}' entries.</value></data>
+  <data name="e826" xml:space="preserve"><value>Invalid field-separation-length '{0}' for managed property reference '{1}' in full text index '{2}' - must be integer in the range 0-256.</value></data>
+  <data name="e827" xml:space="preserve"><value>No managed property reference with importance level '{0}' for full text index '{1}'. All integers from 1-x must be represented as an importance level, with 8 being the maximum value for x.</value></data>
+  <data name="e824" xml:space="preserve"><value>Managed property reference '{0}' occurs more than once in the full text index '{1}'.</value></data>
+  <data name="e825" xml:space="preserve"><value>Invalid importance level '{0}' for managed property reference '{1}' in full text index '{2}' - must be integer in the range 1-7.</value></data>
+  <data name="e859" xml:space="preserve"><value>Problem with quality weight component in rank profile '{0}'. No managed property with name '{1}' and type int or float with sorting enabled exists.</value></data>
+  <data name="e858" xml:space="preserve"><value>Duplicate quality weight component name '{0}' found in 'rank profile '{1}'.</value></data>
+  <data name="e855" xml:space="preserve"><value>Rank model template name '{0}' does not correspond to name '{1}' specified in rank profile '{2}'.</value></data>
+  <data name="e854" xml:space="preserve"><value>Invalid value '{0}' for PositionStopWordThreshold in rank profile '{1}'. Must be a number between 0 and 4294967295.</value></data>
+  <data name="e857" xml:space="preserve"><value>Invalid quality weight '{0}' in rank profile '{1}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e856" xml:space="preserve"><value>Rank model template '{0}' specified in rank profile '{1}' cannot be loaded. File '{2}' does not exist.</value></data>
+  <data name="e851" xml:space="preserve"><value>Rank profile names must be unique, '{0}' used more than once.</value></data>
+  <data name="e850" xml:space="preserve"><value>Rank-profile name '{0}' is invalid. Rank profile names must be lower-cased.</value></data>
+  <data name="e853" xml:space="preserve"><value>Invalid value '{0}' for StopWordThreshold in rank profile '{1}'. The managed property must be a float or integer between 0 and 4294967295.</value></data>
+  <data name="e852" xml:space="preserve"><value>Rank profile name '{0}' must be unique in the managed property namespace. A managed property with name '{1}' already exists.</value></data>
+  <data name="e848" xml:space="preserve"><value>Invalid managed property importance level in full text index mapping for managed property '{0}': No local-field managed property reference found with importance-level '{1}' in full text index '{2}'.</value></data>
+  <data name="e849" xml:space="preserve"><value>Only one rank profile can be the default profile.</value></data>
+  <data name="e844" xml:space="preserve"><value>Invalid full text index name '{0}' in full text index mapping for managed property '{1}'. Full text index does not exist.</value></data>
+  <data name="e845" xml:space="preserve"><value>Invalid full text index name (composite-field-name) '{0}' in the full text index mapping (composite-mapping) for managed property '{1}': composite-field does not have local-field children.</value></data>
+  <data name="e846" xml:space="preserve"><value>Duplicate full text index mapping to '{0}' for managed property '{1}'. Only one mapping to the same full text index allowed for a given managed property in the field-list.</value></data>
+  <data name="e847" xml:space="preserve"><value>Invalid managed property importance level in the full text index mapping for the managed property '{0}' (internal property name '{1}'): Legal range is 1-8. Got value '{2}'.</value></data>
+  <data name="e840" xml:space="preserve"><value>The fallback reference references a non-existent managed property '{0}'.</value></data>
+  <data name="e841" xml:space="preserve"><value>Fallback-ref field '{0}' needs to be in result. Summary type must be set to static.</value></data>
+  <data name="e842" xml:space="preserve"><value>Invalid substring value for managed property '{0}' - must be positive integer.</value></data>
+  <data name="e843" xml:space="preserve"><value>Managed property '{0}' is of type '{1}', but only text properties are allowed to have a full text index-mapping.</value></data>
+  <data name="e879" xml:space="preserve"><value>The full text index reference '{0}' in rank profile '{1}' does not exist.</value></data>
+  <data name="e878" xml:space="preserve"><value>Managed Property Boosts (rank profile '{0}'): Boost for managed property '{1}' has illegal values: Found non-integer boost value '{2}'.</value></data>
+  <data name="e877" xml:space="preserve"><value>Managed Property Boosts (rank profile '{0}'): Boost for managed property '{1}' has illegal values: The number of comma-separated items (keyword,boost) must be even. Found '{2}' items which is an odd number.</value></data>
+  <data name="e876" xml:space="preserve"><value>Managed Property Boosts (rank profile '{0}'): Boost for managed property '{1}' is illegal. Parse error occured when parsing the values for the managed property boost component. Expecting comma-separated list of keywords,boost values.</value></data>
+  <data name="e875" xml:space="preserve"><value>Managed Property Boosts (rank profile '{0}'): Managed property '{1}' does not exist in the list of managed properties.</value></data>
+  <data name="e874" xml:space="preserve"><value>Invalid weight '{0}' for the managed property boost component of 'rank profile '{1}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e873" xml:space="preserve"><value>Invalid resolution '{0}' for freshness component of rank profile '{1}'. Datetime resolution must be 'second', 'minute', 'hour', 'day' or 'year'.</value></data>
+  <data name="e872" xml:space="preserve"><value>No managed property reference exists for the freshness rank component of rank profile '{0}'. This is only allowed if freshness weight is set to 0.</value></data>
+  <data name="e871" xml:space="preserve"><value>Freshness (rank profile '{0}'): Managed property reference '{1}' exists in the list of managed properties, but has wrong type. Type must be datetime.</value></data>
+  <data name="e870" xml:space="preserve"><value>Freshness (rank profile '{0}'): Managed property reference '{1}' does not exist in the list of managed properties. Remove the reference and set freshness weight to 0 if you want to disable the freshness rank component.</value></data>
+  <data name="e868" xml:space="preserve"><value>No managed property reference exists in authority node of rank profile '{0}'. This is only allowed if authority component has weight 0.</value></data>
+  <data name="e869" xml:space="preserve"><value>Invalid weight '{0}' for freshness component of rank profile '{1}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e866" xml:space="preserve"><value>Query authority (rank profile '{0}'): managed property reference '{1}' does not exist in any full text index mappings.</value></data>
+  <data name="e867" xml:space="preserve"><value>Query authority (rank profile '{0}'): Managed property reference '{1}' exists in the full text index mappings, but it has the wrong type. Only type "external" is allowed.</value></data>
+  <data name="e864" xml:space="preserve"><value>No managed property reference exists for the authority weight of rank profile '{0}'. This is only allowed if the authority node has weight set to 0.</value></data>
+  <data name="e865" xml:space="preserve"><value>Invalid weight '{0}' for query authority component of rank profile '{1}'. Weight value must be a non-negative integer.'</value></data>
+  <data name="e862" xml:space="preserve"><value>The authority weight component of rank profile '{0}' references the managed property '{1}', which is not referenced by the full text index.</value></data>
+  <data name="e863" xml:space="preserve"><value>Authority component (rank profile '{0}'): managed property reference '{1}' exists in a full text index, but it has wrong type. Only type "external" is allowed.</value></data>
+  <data name="e860" xml:space="preserve"><value>Invalid weight '{0}' for quality weight component '{1}' of rank profile '{2}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e861" xml:space="preserve"><value>Invalid weight '{0}' for authority weight component of rank profile '{1}'. Weight value must be a non-negative integer.</value></data>
+  <data name="e712" xml:space="preserve"><value>Invalid file path {0}, Please check the folder existence.</value></data>
+  <data name="e710" xml:space="preserve"><value>Could not retrieve type of the resource '{0}'.</value></data>
+  <data name="e711" xml:space="preserve"><value>Unable to communicate with the Resource Store. Make sure that Resource Store is operational on the Admin node.</value></data>
+  <data name="e707" xml:space="preserve"><value>Path  '{0}' points to a directory when a file is expected.</value></data>
+  <data name="e706" xml:space="preserve"><value>Could not verify resource existence.</value></data>
+  <data name="e705" xml:space="preserve"><value>Could not list resources.</value></data>
+  <data name="e704" xml:space="preserve"><value>Could not get resource timestamp.</value></data>
+  <data name="e703" xml:space="preserve"><value>Could not delete resource.</value></data>
+  <data name="e702" xml:space="preserve"><value>Could not download resource.</value></data>
+  <data name="e701" xml:space="preserve"><value>Could not upload resource.</value></data>
+  <data name="e709" xml:space="preserve"><value>Could not retrieve name of the resource: '{0}'.</value></data>
+  <data name="e708" xml:space="preserve"><value>Could not retrieve last modified value for the resource '{0}'.</value></data>
+  <data name="e999" xml:space="preserve"><value>An unknown error occurred.</value></data>
+  </root>
